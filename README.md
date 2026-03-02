@@ -640,30 +640,6 @@ chore: Update dependencies
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 
-## 👨‍💻 Author
-
-**Harish M R**
-- 🎓 B.E. Computer Science and Engineering
-- 🏫 Kumaraguru College of Technology, Coimbatore
-- 📧 Email: harishmr2004@gmail.com
-- 💼 GitHub: [@Harish-M-R](https://github.com/Harish-M-R)
-- 🔗 LinkedIn: [Connect with me](https://linkedin.com/in/harish-m-r)
-
-## 🙏 Acknowledgments
-
-- **Kumaraguru College of Technology** for project support
-- **Project Guide:** [Guide Name] for valuable guidance
-- **NIDHI Payment Gateway** team for integration support
-- **Open Source Community** for amazing libraries and tools
-- **MongoDB** for excellent database documentation
-- **React Team** for the awesome framework
-
-## 📞 Support & Contact
-
-For support, queries, or collaboration:
-- 📧 Email: harishmr2004@gmail.com
-- 🐛 Issues: [GitHub Issues](https://github.com/Harish-M-R/bus-ticket-reservation/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/Harish-M-R/bus-ticket-reservation/discussions)
 
 ## 🗺 Project Roadmap
 
